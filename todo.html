@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>To-Do List</title>
+</head>
+<body>
+  <header>
+    <div class="logo-area">
+      <h3>To-Do List</h3>
+    </div>
+  </header>
+
+  <!-- Main area -->
+   <section class="input-area">
+    <div class="container">
+      <p>Type task here: </p>
+      <input type="text" id="inputTask" placeholder="e.g: Do the dishes">
+
+      <button class="add-task" id="addTask">Add Task</button>
+    </div>
+   </section>
+   <section class="output-area">
+    <div class="container">
+      <h3 class="My list">My List</h3>
+      <ol id="list-holder">
+
+      </ol>
+    </div>
+   </section>
+
+   <script src="todo.js"></script>
+</body>
+</html>
