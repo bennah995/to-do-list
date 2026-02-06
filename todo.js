@@ -1,7 +1,7 @@
 let taskInput = document.getElementById("inputTask");
-let myList =document.getElementById("list-holder")
+let myList =document.getElementById("list-holder");
 
-let addTaskBtn = document.getElementById("addTask")
+let addTaskBtn = document.getElementById("addTask");
 addTaskBtn.addEventListener(`click`, () => {
   let task = taskInput.value;
 
@@ -14,7 +14,7 @@ addTaskBtn.addEventListener(`click`, () => {
 
   // create a done button
   const doneBtn = document.createElement(`button`);
-  doneBtn.textContent = "✅"
+  doneBtn.textContent = "✅Done"
 
   let isDone = false;
   doneBtn.onclick = function(){
@@ -29,16 +29,24 @@ addTaskBtn.addEventListener(`click`, () => {
       li.style.textDecoration = "";
 
       isDone = false;
-
     }
-    
   }
+
+  // create a delete button
+  const deleteBtn = document.createElement(`button`);
+  deleteBtn.textContent = "❌Delete";
+
+  deleteBtn.onclick = function(){
+    li.remove();
+  }
+
 
   // adding text to it
   li.textContent = task;
 
   // appending child
   li.appendChild(doneBtn);
+  li.appendChild(deleteBtn);
   myList.appendChild(li);
 
 
